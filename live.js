@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Elki-2026-D1wt");
+  window.location.replace("https://sd3h.shop/3/rd.php?url=/l/41AD");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
